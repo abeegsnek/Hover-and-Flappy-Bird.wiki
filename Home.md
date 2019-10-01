@@ -1,0 +1,1 @@
+Welcome to the Hover-and-Flappy-Bird wiki!
