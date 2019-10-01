@@ -1,0 +1,1 @@
+* The player can press any key to make the bird flap
